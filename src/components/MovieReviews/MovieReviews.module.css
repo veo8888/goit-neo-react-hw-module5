@@ -1,0 +1,4 @@
+.err {
+  font-size: var(--err-size);
+  color: var(--err);
+}

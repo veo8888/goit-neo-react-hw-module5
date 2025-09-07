@@ -1,18 +1,10 @@
-import clsx from 'clsx';
+import Navigation from '../Navigation/Navigation';
 import css from './Header.module.css';
 
-export function Header({ theme }) {
+export default function Header() {
   return (
-    <header
-      className={clsx(css.header, theme === 'dark' ? css.dark : css.light)}
-    >
-      <nav className={css.nav}>
-        <p>
-          <a className={css.title} href="#">
-            HOMEWORK-05
-          </a>
-        </p>
-      </nav>
+    <header className={css.header}>
+      <Navigation />
     </header>
   );
 }

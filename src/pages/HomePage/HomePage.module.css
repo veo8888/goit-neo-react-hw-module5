@@ -1,0 +1,15 @@
+.main {
+  padding-top: var(--top);
+  text-align: center;
+}
+
+.title {
+  padding-bottom: 20px;
+  -webkit-text-stroke: var(--title-stroke);
+  -webkit-text-fill-color: var(--title-fill);
+}
+
+.err {
+  font-size: var(--err-size);
+  color: var(--err);
+}

@@ -1,0 +1,24 @@
+.grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.link {
+  text-decoration: none;
+  -webkit-text-stroke: var(--link-stroke);
+  -webkit-text-fill-color: var(--link-fill);
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.linkErr {
+  font-size: var(--err-size);
+  -webkit-text-fill-color: var(--link-err-fill);
+}

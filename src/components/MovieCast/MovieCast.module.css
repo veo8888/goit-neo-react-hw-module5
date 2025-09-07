@@ -1,0 +1,24 @@
+.err {
+  font-size: var(--err-size);
+  color: var(--err);
+}
+
+.grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.title {
+  -webkit-text-stroke: var(--title-stroke);
+  -webkit-text-fill-color: var(--title-fill);
+}
+
+.bold {
+  font-weight: bold;
+}

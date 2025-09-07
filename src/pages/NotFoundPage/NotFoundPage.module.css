@@ -1,0 +1,21 @@
+.flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: var(--top);
+}
+
+.err {
+  color: var(--err);
+}
+
+.link {
+  text-decoration: none;
+  color: royalblue;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

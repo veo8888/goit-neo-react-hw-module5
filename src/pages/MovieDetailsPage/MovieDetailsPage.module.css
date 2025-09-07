@@ -1,0 +1,66 @@
+.main {
+  padding-top: var(--top);
+  text-align: center;
+}
+
+.title {
+  padding-bottom: 20px;
+  -webkit-text-stroke: var(--title-stroke);
+  -webkit-text-fill-color: var(--title-fill);
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.subHeader {
+  position: sticky;
+  top: 60px;
+  z-index: 100;
+
+  color-scheme: dark light;
+  color: var(--light-theme-header-color-text);
+  background-color: var(--light-theme-header-color-bg);
+  box-shadow: var(--light-theme-header-box-shadow);
+  box-shadow: var(--light-theme-header-box-shadow);
+  transition: var(--transition-theme-header);
+}
+
+@media (prefers-color-scheme: dark) {
+  .subHeader {
+    color: var(--dark-theme-header-color-text);
+    background-color: var(--dark-theme-header-color-bg);
+    box-shadow: var(--dark-theme-header-box-shadow);
+    box-shadow: var(--dark-theme-header-box-shadow);
+  }
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  gap: var(--gap);
+}
+
+.link {
+  text-decoration: none;
+  color: royalblue;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.active {
+  text-decoration: underline;
+}
+
+.scrollContainer {
+  position: relative;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 1rem;
+  scroll-behavior: smooth;
+}
